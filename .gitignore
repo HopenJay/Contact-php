@@ -1,0 +1,11 @@
+# OS GENERATED FILES
+Thumbs.db
+.DS_Store
+
+
+#VS Code Settings
+.vscode/
+.idea/
+
+#empty file
+grabbingctnt.js

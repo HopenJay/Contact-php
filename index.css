@@ -1,0 +1,190 @@
+/* This is the universal box-sizing rule helps to deal with overflow issue caused by border problem */
+*, *::before, *::after {
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    margin: 0;
+    border: 0;
+    padding: 0;
+    height: 100vh;
+}
+
+.create{
+    border: 1px solid #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1em;
+    border-radius: 15px;
+    font-size: 2em;
+    /* z-index: 1; */
+}
+
+.create > p{
+    color: #000;
+    text-decoration: underline;
+}
+
+.ctntInfo{
+    position: fixed;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px); /*For safari*/
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    /* z-index: 10; */
+    display: none;
+}
+
+.ctntInfo.show{
+    display: grid;
+}
+
+.ctntInfo > div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* width: 80%; */
+}
+
+.ctntInfo > div > button{
+    /* align-self: center; */
+    margin-left: 20em;
+    padding: 0.5em 1em;
+    color: #f00;
+}
+
+.ctntField > fieldset{
+    border-radius: 15px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+}
+
+.ctntField > fieldset > legend{
+    text-align: center;
+}
+
+.NAME{
+    display: flex;
+    gap: 5em;
+}
+
+.NAME > input, .NUMBER > input{
+    border: none;
+    border-bottom: 1px solid #000;
+    outline: none;
+}
+
+/* removing the number spinners{it's n up and down arrow that increases and decreases number} */
+/* Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Firefox */
+input[type=number]{
+    -moz-appearance: textfield;
+}
+
+.store{
+    border-radius: 5px;
+    border: 0.5px solid black;
+    padding: 0.5em 1em;
+    /* color: #fff; */
+}
+
+.NUMBER{
+    display: flex;
+    gap: 3.5em;
+}
+
+.number_box{
+    border: 1px solid #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    padding: 1em;
+    flex-direction: column;
+}
+
+.type{
+    font-size: 1.5em;
+}
+
+.type > a {
+    color: #000;
+}
+
+.number_box > :last-child{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    column-gap: 50px;
+    max-width: 200px;
+    /* margin: 0 auto; */
+    margin-top: 1em;
+}
+
+.number_box > :last-child > button{
+    font-size: 1.5em;
+}
+
+.hamburger{
+    position: fixed;
+    top: 0em;
+    right: 0em;
+    /* padding: 1em; */
+    /* border: 1px solid#000; */
+}
+
+.hamburger > button {
+    width: 100px;
+    height: 50px;
+    /* z-index: -1; */
+}
+
+.nav{
+    /* margin-top: 1em; */
+    /* display: flex; */
+    flex-direction: column;
+    /* gap: -500px; */
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: -9.5em;
+    right: 0em;
+    /* display: none; */
+    transition: all 0.2s ease;
+}
+
+.nav.show{
+    display: flex;
+    top: 3em;
+    right: 0em;
+}
+
+.line{
+    border: 1px solid #000;
+    width: 0;
+    height: 50px;
+    margin-bottom: -0.1em;
+}
+
+.nav > :last-child{
+    border: 1px solid #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    flex-direction: column;
+}
